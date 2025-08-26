@@ -1,12 +1,25 @@
-# React + Vite
+# 🗺️ Mapa de Praias de Florianópolis
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este é um projeto web desenvolvido com React e Leaflet que exibe um mapa interativo de Florianópolis, SC, com marcadores indicando a localização das principais praias da ilha.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Como Executar o Projeto
 
-## Expanding the ESLint configuration
+Para baixar e executar este projeto em outra máquina, você precisará ter o [Node.js](https://nodejs.org/) (que inclui o npm) instalado.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Siga os passos abaixo no seu terminal:
+
+**1. Clone o repositório:**
+Substitua a URL pela URL do seu repositório no GitHub.
+```bash
+git clone [https://github.com/Leonardo-Raimundo/mapa-praias-floripa.git](https://github.com/Leonardo-Raimundo/mapa-praias-floripa.git)
+
+cd mapa-praias-floripa
+
+npm install
+
+npm run dev
+
+Após executar o último comando, o terminal mostrará um endereço local (geralmente http://localhost:5173). Abra este endereço no seu navegador para ver a aplicação funcionando.
+
